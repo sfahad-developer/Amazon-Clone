@@ -25,7 +25,7 @@ padding: 0px;
 }
 
 .logo {
-  background-image: url("/amazon logo.png");
+  background-image: url("amazon logo.png");
   height: 50px;
   width: 110px;
   background-size: cover;
@@ -196,7 +196,7 @@ span {
 
 /* ********** hero section ********* */
 .hero-section{
-    background-image: url(/herosection.jpg);
+    background-image: url(herosection.jpg);
     height: 600px;
     background-size: cover;
 }
